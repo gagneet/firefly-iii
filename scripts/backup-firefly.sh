@@ -1,7 +1,7 @@
 #!/bin/bash
 # Firefly III Database Backup Script
 
-BACKUP_DIR="/home/gagneet/firefly/backups"
+BACKUP_DIR="/home/gagneet/finance/firefly/backups"
 DB_NAME="firefly_db"
 DB_USER="fireflyuser"
 DB_PASS="Gagneet\$5"
